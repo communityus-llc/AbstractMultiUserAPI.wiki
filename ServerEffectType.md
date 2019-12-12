@@ -1,0 +1,5 @@
+https://wiki.atavismonline.com/docs/client_api_10.1.0/api/Atavism/ServerEffectType/
+Fields: protected string effectType https://wiki.atavismonline.com/docs/client_api_10.1.0/api/Atavism/ServerEffectType/62937359 protected string[] effectTypeOptions https://wiki.atavismonline.com/docs/client_api_10.1.0/api/Atavism/ServerEffectType/0D202490
+Init: i.e. ServerOnWhateverEffects public ServerOnWhateverEffects() {}
+Method: public abstract void LoadOptions(EffectsData editingDisplay, bool newItem) https://wiki.atavismonline.com/docs/client_api_10.1.0/api/Atavism/ServerEffectType/4FEEFFB4 public abstract Rect DrawEditor(Rect box, bool newItem, EffectsData editingDisplay, out bool showTimeFields) https://wiki.atavismonline.com/docs/client_api_10.1.0/api/Atavism/ServerEffectType/1554EA5C
+Properties: public abstract string EffectType { get; } https://wiki.atavismonline.com/docs/client_api_10.1.0/api/Atavism/ServerEffectType/CFB2D0C0 public abstract string[] EffectTypeOptions { get; } https://wiki.atavismonline.com/docs/client_api_10.1.0/api/Atavism/ServerEffectType/580F678D
